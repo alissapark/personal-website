@@ -1,9 +1,21 @@
 @import "tailwindcss";
 
-@theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+@font-face {
+  font-family: 'CatalinaVillage';
+  src: url('./assets/fonts/CatalinaVillage.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
 }
+
+@theme {
+  --font-sans: "CatalinaVillage", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --color-primary: oklch(0.5217 0.0505 260.99);
+  --color-secondary: oklch(0.8271 0.0323 261.73);
+  --color-accent: oklch(0.889 0.0421 32.61);
+  --color-bg-primary: oklch(0.9914 0.0098 87.47);
+}
+
 
 html,
 body {
@@ -12,4 +24,9 @@ body {
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;
   }
+}
+
+h1 {
+  font-size: 5rem; /* Adjust this value as needed */
+  font-family: var(--font-sans);
 }
