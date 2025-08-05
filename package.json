@@ -9,6 +9,7 @@
     "typecheck": "react-router typegen && tsc"
   },
   "dependencies": {
+    "@heroui/card": "^2.2.23",
     "@heroui/divider": "^2.2.17",
     "@heroui/image": "^2.2.15",
     "@heroui/system": "^2.4.20",

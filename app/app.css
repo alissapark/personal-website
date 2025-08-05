@@ -14,6 +14,7 @@
   --color-secondary: oklch(0.8271 0.0323 261.73);
   --color-accent: oklch(0.889 0.0421 32.61);
   --color-bg-primary: oklch(0.9914 0.0098 87.47);
+  --color-bg-secondary: oklch(0.8271 0.0323 261.73);
 }
 
 
@@ -28,5 +29,15 @@ body {
 
 h1 {
   font-size: 5rem; /* Adjust this value as needed */
+  font-family: var(--font-sans);
+}
+
+h2 {
+  font-size: 4rem; /* Adjust this value as needed */
+  font-family: var(--font-sans);
+}
+
+h3 {
+  font-size: 3rem; /* Adjust this value as needed */
   font-family: var(--font-sans);
 }
